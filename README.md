@@ -1,6 +1,6 @@
 # Awesome AI Agent Skills
 
-<!-- skill-count: 103 -->
+<!-- skill-count: 104 -->
 
 **103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other tools that support the open Agent Skills standard.**
 
@@ -155,6 +155,7 @@ Browse all 103 skills by category, or use the full searchable index below.
 | [code-documentation](./code-and-development/code-documentation) | Generate comprehensive code documentation |
 | [code-review](./code-and-development/code-review) | Review code for bugs, style violations, and performance issues |
 | [debugging](./code-and-development/debugging) | Identify and fix errors with root cause analysis |
+| [prove-it](./code-and-development/prove-it) | Run the smallest real check and show evidence before claiming work is done |
 | [refactoring](./code-and-development/refactoring) | Improve code quality and maintainability |
 | [testing](./code-and-development/testing) | Write and run unit, integration, and end-to-end tests |
 | [version-control](./code-and-development/version-control) | Manage Git workflows, branching, and merging |
