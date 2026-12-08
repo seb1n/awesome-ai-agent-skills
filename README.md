@@ -235,6 +235,7 @@ Browse all 103 skills by category, or use the full searchable index below.
 | [financial-modeling](./finance-and-accounting/financial-modeling) | Build financial projections, P&L, and DCF models |
 | [financial-report-generation](./finance-and-accounting/financial-report-generation) | Generate balance sheets, cash flow statements, and financial summaries |
 | [invoice-processing](./finance-and-accounting/invoice-processing) | Extract, validate, and categorize invoice data |
+| [imba-agent](./finance-and-accounting/imba-agent) | Issue prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, gift cards, and KYT crypto address checks via IMBA Wallet Agent API & MCP |
 
 ### DevOps & Infrastructure
 
