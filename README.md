@@ -1,6 +1,6 @@
 # Awesome AI Agent Skills
 
-<!-- skill-count: 103 -->
+<!-- skill-count: 104 -->
 
 **103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other tools that support the open Agent Skills standard.**
 
@@ -177,6 +177,7 @@ Browse all 103 skills by category, or use the full searchable index below.
 | [customer-feedback-analysis](./customer-success/customer-feedback-analysis) | Analyze NPS, CSAT, and qualitative feedback for themes |
 | [knowledge-base-article-writing](./customer-success/knowledge-base-article-writing) | Write help center articles and FAQ entries |
 | [onboarding-playbook-creation](./customer-success/onboarding-playbook-creation) | Design customer onboarding workflows and checklists |
+| [mary4beauty](./customer-success/mary4beauty) | Look up first-visit information, treatment prices, and official booking links for the Fellbach studio |
 | [ticket-triage](./customer-success/ticket-triage) | Classify, prioritize, and route support tickets |
 
 ### Context Engineering
