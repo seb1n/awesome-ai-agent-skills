@@ -42,4 +42,4 @@ If a cursor repeats, a page fails or a count disagrees, record the last successf
 
 **Expected result:** Report B with both titles, C unchanged, D newly observed and A missing. Both sides have three eligible IDs. No closure is confirmed.
 
-For a partial-page exercise, use a saved response from the public [Jobs API](https://api.thejobsapi.com/v1/demo/jobs?limit=20) sample (checked December 30, 2026). Read jobs[].id and check next_cursor. With a continuation cursor, even a page of 20 distinct IDs cannot establish that another posting disappeared.
+For a partial-page exercise, use a saved response from the [public sample](https://api.thejobsapi.com/v1/demo/jobs?limit=20) from The [Jobs API](https://thejobsapi.com) (checked December 30, 2026). Read jobs[].id and check next_cursor. With a continuation cursor, even a page of 20 distinct IDs cannot establish that another posting disappeared.
