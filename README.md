@@ -124,6 +124,7 @@ Browse all 103 skills by category, or use the full searchable index below.
 | Skill | Description |
 |-------|-------------|
 | [agent-evaluation](./agent-engineering/agent-evaluation) | Design reproducible evaluations, graders, baselines, and release gates for AI agents |
+| [persona-pack](https://github.com/Artificial-Persona/persona-pack) | MIT zero-dependency CLI to preview, install, and check shared project `SKILL.md` packs across Claude Code and Codex. |
 | [agent-observability](./agent-engineering/agent-observability) | Instrument agent traces, metrics, cost attribution, dashboards, and investigations |
 | [human-in-the-loop](./agent-engineering/human-in-the-loop) | Design auditable approval gates, escalation paths, and safe state transitions |
 | [mcp-server-building](./agent-engineering/mcp-server-building) | Build and verify secure, interoperable Model Context Protocol servers |
